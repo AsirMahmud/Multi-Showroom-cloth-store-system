@@ -19,8 +19,6 @@ pyvenv.cfg
 __pycache__/
 
 # Environment Variables
-.env
-.env.local
 .env.*.local
 
 # OS Files
@@ -30,3 +28,4 @@ Thumbs.db
 # Large files
 rms_backend/project.zip
 *.zip
+config.bat
